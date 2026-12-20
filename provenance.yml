@@ -17,6 +17,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -80,6 +83,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/raphael-ai-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
@@ -89,6 +95,9 @@ artifacts:
   privacy/raphael-ai-privacy-policy.yml:
     method: harvested
     evidence: declared in the artifact
+  security/raphael-ai-domain-security.yml:
+    method: unknown
+    evidence: no authorship recorded
   terms/raphael-ai-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
